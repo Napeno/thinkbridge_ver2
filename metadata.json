@@ -1,0 +1,8 @@
+{
+  "name": "ThinkBridge — Học thông minh cùng AI",
+  "description": "Nền tảng gia sư AI hướng dẫn từng bước giúp học sinh tự nghĩ trước khi xem đáp án, ghi nhật ký tư duy, tích hạt dẻ đổi quà và hỗ trợ giáo viên theo dõi lớp học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
